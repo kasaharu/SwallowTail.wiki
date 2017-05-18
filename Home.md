@@ -7,7 +7,8 @@
     * 「〜とは」というキーワードに反応して検索結果を取得するのに使用
 * [はてなキーワード API](http://developer.hatena.ne.jp/ja/documents/keyword/apis/rest)
     * 廃止
+* [A3RT](https://a3rt.recruit-tech.co.jp/product/)
+    * Talk API を使用して会話できるように
 
 ## 参考になりそうな API 集
 * http://smsurf.app-rox.com/api/
-* [A3RT](https://a3rt.recruit-tech.co.jp/product/)
